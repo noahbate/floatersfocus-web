@@ -4,7 +4,7 @@ import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
 ---
 
-<BaseLayout title="Treatments We're Watching" description="Our watchlist of eye treatments with plausible mechanisms and early signals, but not enough evidence to recommend yet. Saffron, ginkgo, astaxanthin, bilberry, manuka honey, and red light therapy, reviewed honestly." publishedDate="2026-08-09" lastReviewed="2026-09-18">
+<BaseLayout title="Treatments We're Watching" description="Our watchlist of eye treatments with plausible mechanisms and early signals, but not enough evidence to recommend yet. Saffron, ginkgo, astaxanthin, bilberry, manuka honey, red light therapy, and lutein/zeaxanthin, reviewed honestly." publishedDate="2026-08-09" lastReviewed="2026-11-06">
   <Header currentPath="/guides/treatments-watching" slot="header" />
   <main class="flex-1">
     <section class="py-6 border-b border-gray-200 bg-white">
@@ -291,6 +291,57 @@ import Footer from '../../components/Footer.astro';
             that dominate the internet have no authorization and a documented dose risk. For dry AMD it is a
             conversation with a retina specialist, not a purchase. For floaters, which is what this site is
             mostly about, it is nothing.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-12 md:py-16 bg-cream" aria-labelledby="lutein-zeaxanthin-heading">
+      <div class="container mx-auto px-4">
+        <div class="max-w-3xl mx-auto">
+          <h2 id="lutein-zeaxanthin-heading" class="text-2xl md:text-3xl font-bold text-charcoal mb-2">
+            7. Lutein and Zeaxanthin (Macular Pigment), Macular Health / AMD
+          </h2>
+          <p class="verdict verdict-watching mb-6">Watching. Mechanism is real and biologically coherent; human evidence is epidemiologic and mixed.</p>
+          <p class="text-text mb-4">
+            These two carotenoids are the only ones the human retina selectively accumulates, and they are
+            concentrated so heavily in the macula that they are visible as a yellow spot, the macular pigment.
+            They absorb blue light and act as antioxidants, which is a plausible photoprotection story. The
+            question is whether that story holds up in humans.
+          </p>
+
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Mechanism (plausible)</h3>
+          <p class="text-text mb-4">
+            Macular pigment sits in the fovea and the retinal pigment epithelium, where it absorbs
+            short-wavelength (blue) light before it reaches the photoreceptors and scavenges reactive oxygen
+            species. Both are biologically coherent routes to slower photo-oxidative damage, the kind of damage
+            implicated in AMD progression.
+          </p>
+
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Evidence</h3>
+          <ul class="space-y-2 text-sm text-text mb-6 list-disc pl-5">
+            <li><strong>Schepens/Harvard quail study (2002).</strong> Japanese quail (cone-rich retina, accumulates zeaxanthin and lutein like humans) were raised on carotenoid-deficient, normal, or zeaxanthin-supplemented diets, then exposed to bright light. Photoprotection was strongly correlated with retinal zeaxanthin concentration: high-zeaxanthin retinas had minimal damage, deficient retinas had severe damage. Zeaxanthin and vitamin E both protected rods and cones. Notably, <strong>lutein did not protect</strong> in this study. Toyoda Y, et al. <em>Invest Ophthalmol Vis Sci</em> 2002;43(4):1210-21. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/11923268/" target="_blank" rel="noopener">11923268</a>. A second paper in <em>Exp Eye Res</em> (Nov 2002) reported the long-term (6-month) arm.</li>
+            <li><strong>Epidemiologic studies (mixed).</strong> Some studies associate higher dietary or plasma lutein/zeaxanthin with reduced risk of advanced AMD; others find no association. It is not yet clear whether any reduced risk is due to the carotenoids themselves or to other nutrients in the plants that contain them.</li>
+            <li><strong>AREDS2 (2013).</strong> The AREDS2 formula substituted lutein (10 mg) plus zeaxanthin (2 mg) for beta-carotene in the original AREDS formula, for people with intermediate AMD. AREDS2 was a formula-comparison trial, not a standalone test of lutein/zeaxanthin versus placebo in healthy eyes, so it does not by itself prove prevention.</li>
+          </ul>
+
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Caveats</h3>
+          <ul class="space-y-2 text-sm text-text mb-6 list-disc pl-5">
+            <li><strong>Animal model, not human trial.</strong> The Schepens work is quail light-damage data. There is no human RCT showing that lutein or zeaxanthin alone slows AMD progression.</li>
+            <li><strong>Epidemiologic evidence is mixed and confounded.</strong> Diet studies cannot cleanly separate the carotenoids from everything else in a vegetable-rich diet.</li>
+            <li><strong>The lutein non-protection finding cuts against the pairing.</strong> The standard "lutein + zeaxanthin" combination assumes both help; the Schepens study found only zeaxanthin (and vitamin E) was protective. Meso-zeaxanthin was not tested.</li>
+            <li><strong>Source framing.</strong> The widely circulated summary of the Schepens work is hosted by an advocacy foundation (American Macular Degeneration Foundation) with promotional language ("essential role," "direct proof"). The underlying papers are peer-reviewed; the framing is not neutral.</li>
+            <li><strong>AREDS2 is a formula change, not a prevention trial.</strong> It supports including lutein/zeaxanthin in the AREDS formula for intermediate AMD; it does not show that healthy eyes benefit from supplementing.</li>
+            <li><strong>No evidence for floaters.</strong> Macular pigment is a retinal phenomenon. It has no mechanism to affect vitreous collagen or floaters, which is the main subject of this site.</li>
+          </ul>
+
+          <h3 class="text-xl font-semibold text-charcoal mb-3">Bottom Line</h3>
+          <p class="text-text mb-4">
+            Biologically coherent, cheap, and low-risk, and the AREDS2 formula includes them for intermediate AMD.
+            But the evidence that taking lutein/zeaxanthin prevents AMD is epidemiologic and mixed, and the
+            strongest mechanistic evidence is animal. A diet rich in dark leafy greens and colorful vegetables
+            is the low-risk default; supplementing is reasonable as part of AREDS2 for intermediate AMD, not
+            a standalone prevention strategy for healthy eyes.
           </p>
         </div>
       </div>
