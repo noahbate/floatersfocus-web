@@ -28,6 +28,9 @@ const {
   authorName = "NP Bate, Ed.S.",
   ogImage
 } = Astro.props;
+// Self-referencing canonical: each page points at its own URL (no trailing slash).
+const pagePath = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '').replace(/\/+$/, '');
+const effectiveCanonical = canonicalURL || `https://floatersfocus.org${pagePath}`;
 const siteTitle = "Floaters Focus";
 const fullTitle = `${title} | ${siteTitle}`;
 const defaultDescription = "Friendly, evidence-backed guidance for floaters, macular health, and eye discomfort. No medical jargon, no miracle cures—just real options that work.";
@@ -39,7 +42,7 @@ const jsonLd = JSON.stringify({
   "@type": "WebPage",
   "name": fullTitle,
   "description": description || defaultDescription,
-  "url": canonicalURL || "https://floatersfocus.org",
+  "url": effectiveCanonical,
   "author": {
     "@type": "Person",
     "name": authorName
@@ -61,7 +64,7 @@ const jsonLd = JSON.stringify({
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light dark" />
     <meta name="description" content={description || defaultDescription} />
-    <link rel="canonical" href={canonicalURL || "https://floatersfocus.org"} />
+    <link rel="canonical" href={effectiveCanonical} />
     <title>{fullTitle}</title>
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description || defaultDescription} />
