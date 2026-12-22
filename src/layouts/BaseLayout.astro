@@ -1,6 +1,5 @@
 ---
 import '../styles/global.css';
-import SpeedInsights from '@vercel/speed-insights/astro';
 const metaPixelId = import.meta.env.PUBLIC_META_PIXEL_ID || '';
 const pixelScript = metaPixelId
   ? `!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -106,10 +105,6 @@ const jsonLd = JSON.stringify({
   </head>
   <body class="min-h-screen flex flex-col">
     <a href="#main-content" class="skip-link">Skip to main content</a>
-    <script>
-      import { inject } from '@vercel/analytics';
-      inject();
-    </script>
     <script is:inline>
       (function() {
         // v2 key: ignores old stored 'light' values from the pre-dark-default era.
@@ -142,6 +137,5 @@ const jsonLd = JSON.stringify({
       <slot />
     </main>
     <slot name="footer" />
-    <SpeedInsights />
   </body>
 </html>
